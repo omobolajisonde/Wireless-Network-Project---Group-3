@@ -3,7 +3,7 @@
 Wireless Networks Integrated Team Project, Fall 2026
 College of Engineering, Hanyang University
 
-**Team 3:** Omobolaji Sonde (2026255261), Khan Waleed (2026234486)
+**Group 3:** Omobolaji Sonde (2026255261), Waleed Khan (2026234486)
 
 This repository holds the computational material behind our Final Project Report (Milestone 6): the scripts that reproduce the main operating-point calculations, the scripts that generate the report figures, the figures themselves, and the swept data.
 
