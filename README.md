@@ -65,4 +65,4 @@ python src/make_architecture.py  # writes plots/fig1_system_architecture.png
 
 ## Main assumptions
 
-DW1000 Channel 5 (499.2 MHz at 6489.6 MHz), transmit power at the −41.3 dBm/MHz limit, 0 dBi antennas, 6 dB noise figure, free-space propagation, a 10 dB NLOS obstruction, 1.2 m/s walking speed, 50 ms LS + UT-PSO processing per record and a 70% planning limit. The 110 kbps radio rate and 280 ms DS-TWR cycle come from our team's UWB testbed work. See report Section III for the full parameter table and Section VII for limitations.
+DW1000 Channel 5 (499.2 MHz at 6489.6 MHz), transmit power at the −41.3 dBm/MHz limit, 0 dBi antennas, 6 dB noise figure, free-space propagation, a 10 dB NLOS obstruction, 1.2 m/s walking speed, 50 ms LS + UT-PSO processing per record and a 70% planning limit. The 110 kbps radio rate and 280 ms DS-TWR cycle come from Khan et al. (2026), submitted to IEEE Access. See report Section III for the full parameter table and Section VII for limitations.
